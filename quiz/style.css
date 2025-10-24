@@ -1,0 +1,224 @@
+/* FONT */
+@font-face {
+  font-family: 'BLACKCHA';
+  src: url('fonts/BLKCHCRY.TTF') format('truetype');
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #125c2f;
+    font-family: BLACKCHA, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+    cursor: url('jinshi.png'), pointer;
+}
+
+/* IMAGE */
+img {
+    display: block;
+    margin: 40px auto 20px;
+    width: 200px;
+    height: 150px;
+    border-radius: 10%;
+    /* animation: float 2s ease-in-out infinite; */
+}
+/* @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+} */
+
+.clickme {
+    width: 35%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    margin: 40px auto 0;
+    border-radius: 20px;
+    background-color: #766da7;
+    color: #edebdd;
+    font-family: BLACKCHA, sans-serif;
+}
+/* hEADINGS */
+h1 {
+    color: #F6F1E9;
+    font-size: 3rem;
+    -webkit-text-stroke: 0.150px rgb(176, 38, 38);
+    text-align: center;
+    margin-top: 0;
+}
+h3 {
+    margin: 30px auto 0;
+    text-align: center;
+    font-size: 2rem;
+    color: #edebdd;
+}
+h4 {
+    text-align: center;
+    margin: 30px auto 0;
+    font-size: 1rem;
+    color: #b3bb70;
+    height: auto;
+    width: auto;
+}
+.heading-secondary-grouped {
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    color: #edebdd;
+}
+
+/* CONTAINER + BUTTONS */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    margin-top: 60px;
+    border-radius: 50px;
+    height: auto;
+    width: 560px;
+    max-width: 90%;
+    background: none;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.choices {
+    margin-top: 10px;
+    width: 100%;
+}
+.centered {
+    text-align: center;
+}
+
+/* Default button styles */
+.btn--default, .continue {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px auto;
+    gap: 12px;
+    background: #4b2a45;
+    color: #edebdd;
+    height: 40px;
+    width: 80%;
+    max-width: 300px;
+    border: 0;
+    border-radius: 50px;
+    font-family: CubicFive12, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.btn--default:hover, .continue:hover {
+    cursor: url('maomao.png'), pointer;
+    background-color: #8d7a0d;
+    color: #edebdd;
+}
+
+/* PROGRESS & RESULTS */
+#progress {
+    margin-top: 20px;
+    text-align: center;
+}
+p {
+    color: #edebdd;
+    text-align: center;
+}
+.results {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 500px;
+}
+.result-item {
+    background: #4b2a45;
+    color: #edebdd;
+    border-radius: 15px;
+    padding-left: 40px;
+    padding: 12px 15px;
+    width: 100%;
+    transition: background 0.3s ease;
+    box-sizing: border-box;
+}
+.result-item.correct {
+    border-left: 5px solid rgb(18, 66, 18);
+}
+.result-item.wrong {
+    border-left: 5px solid rgb(197, 116, 116);
+}
+.result-item p {
+    margin: 4px 0;
+}
+.correct-answer {
+    color: #bde19c;
+    font-weight: bold;
+}
+
+/* Tablet 
+@media (max-width: 1024px) {
+    h1 { font-size: 20px; }
+    h3 { font-size: 18px; }
+    .container {
+        width: 90%;
+        margin-top: 80px;
+    }
+}
+
+/* Mobile
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    img {
+        width: 120px;
+    }
+
+    h1 {
+        font-size: 12rem;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    h4 {
+        font-size: 11px;
+    }
+
+    .container {
+        width: 100%;
+        margin-top: 40px;
+        padding: 15px;
+        border-radius: 25px;
+    }
+
+    .btn--default, .continue {
+        width: 100%;
+        height: 35px;
+        font-size: 13px;
+    }
+
+    .submit {
+        width: 90px;
+        height: 35px;
+        font-size: 13px;
+    }
+
+    .results {
+        width: 100%;
+    }
+
+    .result-item {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+*/
